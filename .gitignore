@@ -1,0 +1,20 @@
+# Данные: большие файлы, источники указаны в README проектов
+*.csv
+*.zip
+*.pq
+*.parquet
+card_transactions/
+LCDataDictionary.xlsx
+
+# Python и Jupyter
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+venv/
+
+# Редакторы и ОС
+.vscode/
+.idea/
+~$*
+Thumbs.db
+.DS_Store
